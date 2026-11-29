@@ -26,7 +26,7 @@ Even though I vibe coded this whole thing, there were 100's of decisions that I 
 - The ward step meter used to show on the main game screen but it was distracting and I moved it to only show while the menu was open
 - Added New Game Plus with the ability to tweak enemy boosts to players' preference
 - Added Endless Tower mode with new bosses and rewards for completing each set of 10 floors (3 Relics and Permanent Stats buffs)
-- Added Underwater Dungeon in New Game Plus with new bosses every ten floors and new Spells/Abilities aquired upon completion (New Relic as well)
+- Added Underwater Dungeon in New Game Plus with new bosses every ten floors and new Spells/Abilities/Relic aquired upon completion
 - Added Colosseum Mode with new powerful items and new bosses
 - Designed all the items for Colosseum Mode and set the BP cost
 - Tweaked all spells/abilities for Power, MP, name, level aquired, etc.
