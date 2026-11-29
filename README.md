@@ -49,6 +49,7 @@ Even though I vibe coded this whole thing, there were 100's of decisions that I 
 - Separated Spells from Abilities (used to be only spells)
 - Added Status effects (Sleep, Poison, Silence)
 - Made it so Right Click acts as 'back' and 'open menu'
+- Specified colors for different status effects
 - And many, many more...
 
 Nearly everything in this game was thought through and implemented intentionally.
