@@ -5,7 +5,7 @@ It will dynamically look for them when loading up the game each time.
 
 **Music Credits**
 
-*Thrice* Arena1-4, ArenaBoss1
+*Thrice:* Arena1-4, ArenaBoss1
 
 *Cataratas en Siberia:* Battle1-2 and Tower1-3
 
