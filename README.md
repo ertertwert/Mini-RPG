@@ -16,7 +16,7 @@ It will dynamically look for them when loading up the game each time.
 *The Last Dinner Party:* Dungeon3-4, Town1-2, World1-2 and Boss1
 
 
-*Design Decisions*
+**Design Decisions**
 
 Even though I vibe coded this whole thing, there were 100's of decisions that I made along the way to improve quality of life, feel and speed. Some of the changes that I can recall are:
 
